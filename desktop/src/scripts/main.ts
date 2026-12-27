@@ -431,12 +431,9 @@ onedriveCheckbox?.addEventListener("click", async (e) => {
     onedriveCheckbox.checked = false;
 
     if (!onedriveChanging) {
-        const onedriveAsk = await ask(
-            "Uninstalling OneDrive will delete all of your OneDrive files, make sure to backup if you wish to proceed. Do you want to continue?",
-            {
-                title: "Uninstall OneDrive",
-            },
-        );
+        const onedriveAsk = await ask(window.t["dialog.onedrive.desc"], {
+            title: window.t["dialog.onedrive.title"],
+        });
 
         if (onedriveAsk) {
             onedriveChanging = true;
@@ -586,8 +583,8 @@ document.querySelectorAll(".checkbox-wrapper").forEach((wrapper) => {
 // Run Button
 document.getElementById("runBtn")?.addEventListener("click", async function () {
     if (!restoreCheckbox.checked) {
-        let restoreAsk = await ask("Do you want to create a restore point?", {
-            title: "Restore Point",
+        let restoreAsk = await ask(window.t["dialog.restorepoint.desc"], {
+            title: window.t["dialog.restorepoint.title"],
         });
 
         if (!restoreContainer) return;

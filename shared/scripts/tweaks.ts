@@ -245,7 +245,7 @@ const applyPreset = (ids: string[]) => {
         applyPreset(presets[preset]);
         window.notify(
             window.t["notify.preset.title"],
-            window.t["notify.preset.desc"].replace("{preset}", preset),
+            window.t["notify.preset.desc"].replace("{preset}", window.t[`presets.name.${preset}`]),
         );
     }),
 );
