@@ -1,82 +1,110 @@
-# WinScript
+# WinScript 日本語版（非公式フォーク）
 
-<a href="https://github.com/flick9000/winscript"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/stars/flick9000/winscript.svg?variant=outline&amp;size=sm&amp;mode=dark"><img alt="GitHub Stars" src="https://www.shieldcn.dev/github/stars/flick9000/winscript.svg?variant=outline&amp;size=sm&amp;mode=light"></picture></a>
-<a href="https://github.com/flick9000/winscript/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/downloads/flick9000/winscript.svg?variant=outline&amp;size=sm&amp;mode=dark"><img alt="GitHub Downloads" src="https://www.shieldcn.dev/github/downloads/flick9000/winscript.svg?variant=outline&amp;size=sm&amp;mode=light"></picture></a>
-<a href="https://github.com/flick9000/winscript/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/release/flick9000/winscript.svg?variant=outline&amp;size=sm&amp;mode=dark"><img alt="GitHub Release" src="https://www.shieldcn.dev/github/release/flick9000/winscript.svg?variant=outline&amp;size=sm&amp;mode=light"></picture></a>
-<a href="https://github.com/sponsors/flick9000"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/Sponsor-GitHub.svg?logo=githubsponsors&amp;variant=outline&amp;size=sm&amp;mode=dark"><img alt="GitHub Sponsors" src="https://www.shieldcn.dev/badge/Sponsor-GitHub.svg?logo=githubsponsors&amp;variant=outline&amp;size=sm&amp;mode=light"></picture></a>
-<a href="https://ko-fi.com/flick9000"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/Ko--fi-sponsor.svg?logo=kofi&amp;variant=outline&amp;size=sm&amp;mode=dark"><img alt="Ko-fi" src="https://www.shieldcn.dev/badge/Ko--fi-sponsor.svg?logo=kofi&amp;variant=outline&amp;size=sm&amp;mode=light"></picture></a>
+[flick9000/winscript](https://github.com/flick9000/winscript) のデスクトップ版を日本語化した、個人用の改変版です。本家の公式な日本語版ではありません。
 
-WinScript is a lightweight and easy to use tool designed to improve and customize your Windows experience. Easily remove bloatware, disable telemetry, improve Windows performance, bulk install your favorite apps, and more.
-<br>
+英語の原文は [README.en.md](README.en.md) にあります。
 
-![App Screenshot](/shared/public/winscript.webp)
+WinScriptは、Windowsを使いやすく調整するための軽量なツールです。不要なアプリの削除、テレメトリの無効化、パフォーマンスの改善、アプリの一括導入などができます。
 
-## Features
+![アプリの画面（本家の英語版）](/shared/public/winscript.webp)
 
-### 🧹 Debloat
+## 本家との違い
 
-Remove pre-installed bloatware and unnecessary components from Windows. Uninstall Microsoft Store, OneDrive, Copilot, and Edge; disable Widgets, Recall, and Consumer Features; and strip out anything else you don't need.
+元にした版: v3.2.0（コミット `d465994`）
 
-### 🔒 Privacy
+| 変更日 | 変更点 |
+|---|---|
+| 2026-12-28 | 日本語の翻訳を追加 |
+| 2026-12-28 | 確認ダイアログ、プリセット名、Microsoftアプリ名を翻訳の対象に追加 |
+| 2026-12-28 | 実際の削除対象と食い違っていたアプリの表示名3件を修正 |
+| 2026-12-29 | 起動時の更新確認を停止 |
+| 2026-12-29 | READMEを日本語化 |
 
-Take back control of your data. Block app access to sensitive permissions, disable background syncing of themes and passwords, and stop Microsoft's telemetry across Windows, Office, Search, and more. Also covers third-party data collection from apps like Adobe, VS Code, and Nvidia.
+- 生成されるPowerShellスクリプトは変更していません。実行中のターミナル表示は英語です。
+- Web版とドキュメントサイトは日本語化していません。
+- 更新の案内は表示されません。新しい版は[本家のリリース](https://github.com/flick9000/winscript/releases)で確認してください。
 
-### ⚡ Performance
+## 使う前の注意
 
-You can enable the Ultimate Performance plan, reduce mouse input delays, disable Superfetch and Storage Sense, tune Windows Defender's CPU usage, and adjust startup services among many other tweaks.
+- 「スクリプトの実行」を押すと、Windowsの設定が実際に変わります。アプリやファイルが削除される項目や、セキュリティが低下する項目もあります。
+- 必要なファイルをバックアップし、復元ポイントを作成してから実行してください。
+- 内容が分からない項目は選ばないでください。
 
-### 📦 App Installer
+## 主な機能
 
-The Browse Apps section makes it easy to bulk install all your essential software in just a few clicks. Choose from a list of popular apps, browsers, utilities, dev tools, media players, and more, and WinScript will generate a script to install using your preferred package manager: Chocolatey or Winget.
+### 🧹 不要機能の削除
 
-### 💿 Unattended Setup
+プリインストールされた不要なアプリや構成要素をWindowsから削除します。Microsoft Store、OneDrive、Copilot、Edgeの削除、ウィジェット、Recall、コンシューマ向け機能の無効化などができます。
 
-Create a customized _autounattend.xml_ file to automate Windows installations from start to finish. Bypass Windows 11 hardware requirements, create local accounts, skip unnecessary OOBE prompts and updates, and automatically run your WinScript configuration after setup completes.
+### 🔒 プライバシー
 
-## Usage
+アプリによるデータやデバイスへのアクセスを制限し、テーマやパスワードの同期を無効にします。Windows、Office、検索などのMicrosoftのテレメトリに加え、Adobe、VS Code、NVIDIAなど他社製ソフトのデータ収集も対象です。
 
-🖥️ **Run directly**:
+### ⚡ パフォーマンス
 
-```ps1
-irm "https://winscript.cc/irm" | iex
+「究極のパフォーマンス」電源プランの有効化、マウスの入力遅延の軽減、Superfetchとストレージセンサの無効化、Windows DefenderのCPU使用率の調整、サービスの起動設定の変更などができます。
+
+### 📦 アプリの導入
+
+ブラウザ、ユーティリティ、開発ツール、メディアプレーヤーなどの一覧から選び、まとめて導入できます。パッケージマネージャは、ChocolateyとWingetから選べます。
+
+### 💿 無人セットアップ
+
+Windowsのインストールを自動化する _autounattend.xml_ を作成します。Windows 11のハードウェア要件の回避、ローカルアカウントの作成、初期設定（OOBE）の画面や更新の省略、セットアップ後のWinScriptの設定の自動実行に対応しています。
+
+## 使い方
+
+### このフォーク（日本語版）
+
+ビルド済みのファイルは配布していません。次の「ビルド手順」で `WinScript.exe` を作成し、起動してください。起動には管理者権限が必要です。
+
+設定ファイルを読み込んで起動する場合は、`-i` を付けます。
+
+```powershell
+.\WinScript.exe -i "C:\path\to\config.json"
 ```
 
-🖥️ **Install via Winget**:
+### 本家の英語版
 
-```ps1
+次のコマンドで実行、導入されるのは**本家の英語版**です。このフォークの日本語版ではありません。
+
+```powershell
+irm "https://winscript.cc/irm" | iex
 winget install winscript
 ```
 
-⚙️ **Import a configuration file**:
+本家の版とこのフォークは識別子が同じため、両方を使うと言語などの設定を共有します。
 
-Use the -i flag to import a configuration file when launching the app.
+## ビルド手順
 
-```ps1
-.\winscript.exe -i "C:\path\to\config.json"
+必要なもの:
+
+- Node.js 22.23.4以上
+- Rust（最新の安定版、MSVC版）
+- Microsoft C++ Build Tools（「C++によるデスクトップ開発」を選択）
+- WebView2（Windows 11には標準で入っています）
+
+```powershell
+git clone -c core.autocrlf=false https://github.com/taketake5656/winscript.git
+cd winscript\desktop
+npm ci
+cd ..\shared
+npm ci
+cd ..\desktop
+npm run tauri build -- --no-bundle
 ```
 
-## Support
+`desktop\src-tauri\target\release\WinScript.exe` ができます。作成するのはポータブル版だけです。
 
-### 👷 Contributing
+## コード署名
 
-Contributions are welcome! Fork the repository and create a pull request with your changes.
+本家の版は、[SignPath.io](https://about.signpath.io) と [SignPath Foundation](https://signpath.org) の提供によりコード署名されています。**この署名は、このフォークには適用されません。** ビルドした `WinScript.exe` は未署名のため、起動時に「不明な発行元」と表示されます。
 
-### ⭐ Star
+## 本家の支援と連絡先
 
-Feel free to leave a star and help the project reach more people!
+- 本家を支援する場合は、[GitHub Sponsors](https://github.com/sponsors/flick9000) または [Ko-fi](https://ko-fi.com/flick9000) を利用してください。
+- 日本語訳やこのフォークの不具合は、本家に問い合わせないでください。
 
-### ☕ Donate
+## ライセンス
 
-If you find this project helpful, consider supporting it by [buying me a coffee!](https://ko-fi.com/flick9000)
-
-## Code Signing
-
-📜 Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).
-
-## Contact
-
-📧 Have a question or want to get in touch? Reach out at contact@winscript.cc
-
-## License
-
-📒 This project is licensed under the GPL v3 License. See the [LICENSE](LICENSE) file for more details.
+本家と同じGPL-3.0です。詳細は [LICENSE](LICENSE) を参照してください。元のWinScriptの著作権は、本家の作者と貢献者にあります。
