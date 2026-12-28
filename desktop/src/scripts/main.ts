@@ -169,7 +169,8 @@ foreach ($process in $processes) {
     }
 }
 
-isInstalled();
+// フォーク独自: 本家の英語版へ更新されるのを防ぐため、起動時の更新確認を止める
+// isInstalled();
 
 function isWindows11() {
     const osVersion = version();
